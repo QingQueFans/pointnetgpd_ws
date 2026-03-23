@@ -1,0 +1,20 @@
+cmake_minimum_required(VERSION 3.8)
+project(my_grasp_interfaces)
+
+# 添加 C++ 标准
+if(NOT CMAKE_CXX_STANDARD)
+  set(CMAKE_CXX_STANDARD 17)
+endif()
+
+# 查找依赖
+find_package(ament_cmake REQUIRED)
+find_package(rosidl_default_generators REQUIRED)
+find_package(geometry_msgs REQUIRED)
+
+# 生成接口
+rosidl_generate_interfaces(${PROJECT_NAME}
+  "srv/GetBestGrasp.srv"
+  DEPENDENCIES geometry_msgs
+)
+
+ament_package()

@@ -1,0 +1,11 @@
+setup.py
+pointnet_grasp_stage/__init__.py
+pointnet_grasp_stage/grasp_stage.py
+pointnet_grasp_stage/model_loader.py
+pointnet_grasp_stage.egg-info/PKG-INFO
+pointnet_grasp_stage.egg-info/SOURCES.txt
+pointnet_grasp_stage.egg-info/dependency_links.txt
+pointnet_grasp_stage.egg-info/entry_points.txt
+pointnet_grasp_stage.egg-info/requires.txt
+pointnet_grasp_stage.egg-info/top_level.txt
+pointnet_grasp_stage.egg-info/zip-safe

@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: pointnet_grasp_stage
+Version: 0.0.0
+Summary: PointNetGPD grasp stage for MoveIt Task Constructor
+Author: diyuanqiongyu
+Author-email: diyuanqiongyu@example.com
+License: BSD-3-Clause
+Requires-Dist: setuptools
+Dynamic: author
+Dynamic: author-email
+Dynamic: license
+Dynamic: requires-dist
+Dynamic: summary

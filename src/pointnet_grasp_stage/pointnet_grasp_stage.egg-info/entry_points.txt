@@ -1,0 +1,2 @@
+[console_scripts]
+grasp_demo = pointnet_grasp_stage.grasp_demo:main
